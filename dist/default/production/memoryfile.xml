@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<project>                                  
+  <executable name="dist/default/production/MCC_USB_BLE_Dongle_V8.X.production.elf">                 
+    <memory name="program">                 
+      <units>bytes</units>                 
+      <length>263312</length>                 
+      <used>50964</used>                     
+      <free>212348</free>                     
+    </memory>                              
+    <memory name="data">              
+      <units>bytes</units>                 
+      <length>32768</length>                 
+      <used>18682</used>                     
+      <free>14086</free>                     
+    </memory>                              
+  </executable>                            
+</project>                                 
