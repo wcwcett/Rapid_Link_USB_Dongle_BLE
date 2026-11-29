@@ -1,0 +1,1 @@
+ $(MP_EXTRA_CC_PRE)  -g -x c -c -mprocessor=$(MP_PROCESSOR_OPTION)  -fno-common   -DXPRJ_default=$(CND_CONF)    $(COMPARISON_BUILD)  -mdfp="${DFP_DIR}"  E:\1_work\1_GitCode\GitHub_t_Stree\RLX\Dongle\Rapid_Link_USB_Dongle_BLE\BLE_app_host_cdc_basic.c

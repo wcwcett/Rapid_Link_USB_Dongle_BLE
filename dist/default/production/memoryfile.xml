@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?> 
 <project>                                  
-  <executable name="dist/default/production/MCC_USB_BLE_Dongle_V8.X.production.elf">                 
+  <executable name="dist/default/production/Rapid_Link_USB_Dongle_BLE.production.elf">                 
     <memory name="program">                 
       <units>bytes</units>                 
       <length>263312</length>                 
-      <used>50964</used>                     
-      <free>212348</free>                     
+      <used>50987</used>                     
+      <free>212325</free>                     
     </memory>                              
     <memory name="data">              
       <units>bytes</units>                 

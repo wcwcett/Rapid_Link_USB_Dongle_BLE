@@ -1,0 +1,1 @@
+ $(MP_EXTRA_CC_PRE) -g -D__DEBUG   -fframe-base-loclist  -x c -c -mprocessor=$(MP_PROCESSOR_OPTION)  -fno-common   -DXPRJ_default=$(CND_CONF)    $(COMPARISON_BUILD)  -mdfp="${DFP_DIR}"  E:\1_work\1_GitCode\GitHub_t_Stree\RLX\Dongle\Rapid_Link_USB_Dongle_BLE\mcc_generated_files\tmr1.c
